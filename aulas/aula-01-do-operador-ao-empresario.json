@@ -1,0 +1,106 @@
+{
+  "aula": 1,
+  "titulo": "Do operador ao empresário",
+  "modulo": "Fundação",
+  "objetivo_comportamental": "O aluno identifica quais atividades ainda o prendem na operação e define a primeira que vai delegar ou sistematizar na semana seguinte.",
+  "duracao_total": "120 minutos",
+
+  "abertura": {
+    "tipo": "pergunta + caso real",
+    "descricao": "Abra com a pergunta direta no chat ou em voz alta: 'Se você sumir por 15 dias agora — sem avisar ninguém — o que quebra primeiro no seu negócio?' Deixe 90 segundos para as pessoas responderem no chat. Não comente ainda. Entre direto no Caso 1.",
+    "tempo": "12 min",
+    "material": "Slide único com a pergunta em destaque — sem mais nada na tela. O caso é contado, não lido.",
+    "storytelling": {
+      "titulo": "O dono que não conseguia sair de férias",
+      "contexto": "Conte sobre um dono de restaurante que você acompanhou — negócio saudável, bom faturamento, cliente fiel, equipe estável. Todo mundo de fora achava que estava indo bem. Inclusive ele.",
+      "virada": "Ele marca as primeiras férias em quatro anos. Dez dias. A família esperou anos por isso. No terceiro dia fora, o telefone começa a tocar. O gerente não sabe o que fazer com um fornecedor que quer renegociar prazo. No quinto dia, um funcionário pede demissão e ninguém tem autoridade para segurar ou dispensar. No sétimo dia, ele está no quarto do hotel respondendo mensagem de WhatsApp sobre escala de fim de semana.",
+      "detalhe_concreto": "Ele voltou no oitavo dia. Não porque algo quebrou. Porque ele não conseguiu ficar. O negócio não entrou em colapso — mas ele também não descansou. Dez dias de férias viraram oito dias de trabalho remoto mal feito, num quarto de hotel, longe da família e longe do negócio.",
+      "conclusao_narrada": "Quando ele me contou isso, ele disse uma frase que eu não esqueci: 'Eu achei que o problema era que minha equipe não estava pronta. Aí percebi que o problema era que eu nunca deixei eles ficarem prontos.' Essa frase é o tema inteiro desta aula.",
+      "instrucao_de_facilitacao": "Depois de contar, silêncio de 5 segundos. Depois: 'Alguém aqui já viveu alguma versão disso?' Leia duas ou três respostas do chat em voz alta e siga para o enquadramento teórico."
+    }
+  },
+
+  "enquadramento_teorico": {
+    "conceitos_centrais": [
+      "Operador vs. Empresário — os dois modos de existir num negócio",
+      "A transição acontece em etapas, não de uma vez",
+      "Crescimento limitado pela energia vs. crescimento limitado pelo modelo"
+    ],
+    "abordagem": "Apresente o quadro comparativo do currículo — Operador de um lado, Empresário do outro — mas construa ao vivo, item por item, provocando reconhecimento antes de mostrar o lado empresário. 'O operador executa as tarefas do dia. Quem aqui fez isso hoje antes de entrar aqui?' Espere a reação do chat. Vá item por item antes de revelar o lado empresário.",
+    "tempo": "25 min",
+    "storytelling": {
+      "titulo": "Dois donos, mesmo bairro, mesmo segmento — destinos diferentes",
+      "quando_usar": "Depois de apresentar o quadro comparativo completo. O quadro cria o contexto, o caso cria a memória.",
+      "perfil_operador": "O primeiro passou cinco anos aperfeiçoando o que já fazia. É o melhor operador da própria cozinha. Conhece cada fornecedor pelo nome, resolve cada problema pessoalmente, está lá todos os dias das 9h às 23h. O restaurante é impecável quando ele está. O problema: ele não consegue tirar um sábado de folga sem o movimento cair. Ele tem 47 anos, trabalha mais do que quando começou, e fatura praticamente o mesmo de 2019 corrigido pela inflação.",
+      "perfil_empresario": "O segundo era pior operador que o primeiro em 2019. A comida era boa, não excepcional. O serviço era ok. Mas ele fez uma coisa diferente: passou o primeiro ano documentando tudo que fazia, treinando um gerente para substituí-lo, e saindo da operação uma tarde por semana para pensar no negócio. No segundo ano, abriu a segunda unidade com um sócio operador. No quarto ano, tinha três. Hoje ele aparece nos restaurantes três vezes por semana. O resto do tempo ele usa para decidir onde vai abrir o próximo.",
+      "conclusao_narrada": "Eu vi esses dois perfis dezenas de vezes. E o que me marcou é que o operador geralmente é mais dedicado, mais presente, mais comprometido. Só que dedicação dentro de um modelo errado não escala. Ela esgota.",
+      "instrucao_de_facilitacao": "Depois do caso, pergunta direta: 'Em qual desses dois perfis você se reconhece mais hoje?' Peça que respondam no chat com 1 para o primeiro perfil e 2 para o segundo. Leia a proporção em voz alta e use como transição para a dinâmica."
+    },
+    "transicao_para_pratica": "Ótimo saber onde cada um está. Agora vamos descobrir o que especificamente ainda te prende — porque é diferente para cada negócio. Vamos fazer isso agora, juntos."
+  },
+
+  "dinamica": {
+    "nome": "Raio-X da Dependência — Três Camadas",
+    "tipo": "individual com compartilhamento estruturado",
+    "objetivo": "O aluno não apenas lista o que faz — ele entende por que ainda faz, qual é o custo real disso, e qual é o próximo movimento concreto para sair desse lugar.",
+    "tempo_total": "40 min",
+
+    "camada_1": {
+      "nome": "O inventário honesto",
+      "tempo": "10 min",
+      "instrucoes": "Peça que abram um documento, papel ou planilha. Instrução exata: 'Liste as 10 atividades que você mais executa no seu negócio durante a semana. Não o que você deveria fazer — o que você realmente faz. Se você passou a última segunda-feira apagando incêndio no estoque, coloca apagando incêndio no estoque.' O objetivo é romper com a lista idealizada. Depois de listar, peça que marquem cada atividade com uma letra: R = Só eu faço. D = Já tem alguém que poderia fazer com treinamento. S = Já existe processo documentado para isso.",
+      "facilitacao": "Enquanto escrevem, pergunte em voz alta sem exigir resposta imediata: 'Quantas dessas atividades estão na sua lista porque você escolheu — e quantas estão porque ninguém mais sabe fazer?' Deixe a pergunta no ar. Ela trabalha enquanto escrevem."
+    },
+
+    "camada_2": {
+      "nome": "O custo que ninguém calcula",
+      "tempo": "12 min",
+      "instrucoes": "Peça que olhem apenas para os itens marcados como R. Instrução: 'Para cada R, escreva ao lado duas coisas: primeiro, quantas horas por semana essa atividade consome. Segundo, o que você deixa de fazer — ou de pensar — porque esse tempo está ocupado.' Depois de preenchido, peça que somem as horas totais dos itens R. Pergunte: 'Esse número — quantas horas por semana você está trabalhando dentro do negócio em vez de no negócio?' Deixe o número aparecer no chat. Não comente ainda. Depois: 'Se você valesse R$ 500 por hora como empresário — quanto essa dependência está te custando por mês?' Não é exercício financeiro — é provocação para que o custo de permanecer operador se torne concreto e pessoal.",
+      "facilitacao": "Quando os números aparecerem no chat, leia alguns em voz alta sem julgamento. 'Fulano, 34 horas por semana nos R. Isso é quase um turno e meio de trabalho que só você pode fazer.' O peso do número dito em voz alta por outra pessoa tem efeito diferente do que quando o aluno lê sozinho."
+    },
+
+    "camada_3": {
+      "nome": "A raiz real da dependência",
+      "tempo": "10 min",
+      "instrucoes": "Peça que escolham o item R que mais consome tempo ou que mais trava o negócio. Instrução: 'Agora escreva por que esse item ainda está com você. Mas não a primeira resposta que vier — essa geralmente é a resposta defensiva. Escreva a segunda resposta. A que aparece quando você é honesto consigo mesmo.' Dê três opções como âncora para quem travar: A = Não existe pessoa capaz de fazer isso. B = Existe pessoa, mas eu nunca parei para treinar. C = Existe pessoa, o processo até poderia existir, mas eu não confio que vai ser feito do jeito certo. Instrução adicional: 'Se sua resposta foi C — não confio que vai ser feito do jeito certo — vá um passo além: o que exatamente você não confia? É o padrão de qualidade final, é a decisão em momentos de exceção que você não documentou, ou é simplesmente que você nunca testou deixar essa pessoa fazer sozinha? Escreva essa resposta específica, não a genérica.' Dê 3 minutos só para essa etapa final.",
+      "facilitacao": "Essa é a camada mais desconfortável — não force compartilhamento em voz alta ainda, o silêncio de quem escreve é parte do processo. Se alguém disser no chat 'não sei o que escrever', responda: 'Escreve mesmo assim. A resposta que você não sabe direito de escrever é geralmente a mais verdadeira.' Circule essa frase e siga para o fechamento da dinâmica sem apressar quem ainda está escrevendo."
+    },
+
+    "compartilhamento": {
+      "nome": "Nomear em voz alta",
+      "tempo": "8 min",
+      "instrucoes": "Peça que, em duplas (breakout de 2) ou no chat se a turma for pequena, cada um diga em uma frase: 'Minha atividade R que mais me trava é ___, e a razão real é ___ (A, B ou C).' Não peça solução ainda — só a nomeação em voz alta. Instrução ao grupo: 'Vocês não precisam resolver agora. Só precisam ouvir o próprio problema dito em voz alta, e ouvir o de outra pessoa.'",
+      "facilitacao": "Volte da dupla/breakout e pergunte: 'Alguém quer repetir para o grupo todo o que acabou de dizer?' Colete duas ou três falas. Normalmente aparecem padrões (muita gente em B ou C) — nomeie o padrão: 'Reparem que quase ninguém aqui está em A. A maioria não está travada por falta de gente capaz — está travada por não ter treinado ou por não confiar no processo. Isso muda completamente o que vocês vão fazer essa semana.' Use essa fala como ponte para a aplicação prática."
+    }
+  },
+
+  "aplicacao_pratica": {
+    "nome": "O primeiro movimento",
+    "tipo": "compromisso individual escrito",
+    "objetivo": "Transformar o diagnóstico em uma ação concreta, específica e com prazo — a primeira atividade R que o aluno vai delegar ou sistematizar na semana seguinte.",
+    "tempo": "25 min",
+    "instrucoes": "Retome o item R escolhido na camada 3. Instrução: 'Escreva o compromisso da semana em uma frase que tenha sujeito, verbo e prazo. Não é intenção — é ação. Errado: vou pensar em delegar o financeiro. Certo: até sexta-feira, vou gravar um vídeo de 15 minutos mostrando ao João como eu fecho o caixa, e ele vai fazer sozinho na segunda-feira seguinte com eu por perto só para conferir.' Dê um roteiro de apoio para quem travar: (1) Qual é a atividade R escolhida? (2) Quem é a pessoa — real, com nome — que vai assumir, mesmo que ainda não esteja pronta? (3) O que precisa existir para essa pessoa conseguir — treinamento, roteiro escrito, checklist, ou só uma primeira tentativa supervisionada? (4) Qual é a data exata em que você vai soltar essa atividade, mesmo que com apoio? Depois de escrito, peça que classifiquem o próprio compromisso: DELEGAR (uma pessoa assume) ou SISTEMATIZAR (um processo é documentado antes de delegar).",
+    "facilitacao": "Circule perguntando no chat: 'Quem já escreveu a data?' Muita gente vai escrever a ação sem prazo — essa é a armadilha mais comum. Não deixe passar: 'Vejo compromissos sem data no chat. Sem data isso é intenção, não compromisso. Voltem e coloquem o dia exato.' Nos últimos 5 minutos, peça que 3 ou 4 pessoas leiam o compromisso completo em voz alta para o grupo — isso funciona como testemunha social e aumenta a chance de execução."
+  },
+
+  "encerramento": {
+    "tipo": "síntese + tarefa da semana + gancho para a próxima aula",
+    "tempo": "18 min",
+    "instrucoes": "Recapitule em três frases o percurso da aula: 'Vocês começaram perguntando o que quebra se vocês sumirem. Descobriram, por camadas, o que ainda os prende e por quê. E terminam com um compromisso específico, com nome e data, para dar o primeiro passo.' Peça que cada aluno copie o compromisso escrito na aplicação prática para o grupo de acompanhamento (WhatsApp ou onde a turma reporta), como tarefa da semana. Anuncie que na próxima aula a checagem vai ser direta: 'Vou perguntar quem cumpriu. Não para cobrar — para vocês perceberem o que atrapalhou quando não cumprirem, porque isso também é informação valiosa sobre o motivo real da dependência.'",
+    "frase_de_fechamento": "'Vocês não vão virar empresário porque decidiram ser. Vocês vão virar empresário toda vez que soltarem uma atividade que só vocês faziam. Essa semana é a primeira vez.'",
+    "gancho_proxima_aula": "Anuncie que a Aula 2 parte exatamente de onde essa termina: o que fazer quando a pessoa para quem você delegou erra — e por que isso não é motivo para retomar a tarefa."
+  },
+
+  "materiais_e_recursos": [
+    "Slide único de abertura com a pergunta de disparo",
+    "Quadro comparativo Operador vs. Empresário (construído ao vivo, item por item)",
+    "Documento/planilha individual para a dinâmica das três camadas",
+    "Roteiro de apoio da aplicação prática (4 perguntas) projetado ou compartilhado no chat",
+    "Canal de acompanhamento da turma para postar o compromisso da semana"
+  ],
+
+  "avaliacao_de_aprendizagem": {
+    "evidencia_de_sucesso": "Todo aluno sai da aula com um compromisso escrito, específico e datado, classificado como DELEGAR ou SISTEMATIZAR, referente a uma atividade R real do seu negócio.",
+    "sinal_de_alerta": "Compromissos vagos, sem data, ou que dependem de uma condição futura ('quando eu tiver tempo', 'quando contratar alguém') indicam que o aluno ainda não completou a camada 3 — vale retomar individualmente antes da próxima aula."
+  }
+}
