@@ -1,0 +1,8 @@
+{
+  "name": "Remix Meatz Burger - Central de Monitoramento de Sistemas",
+  "description": "Dashboard de status e monitoramento operacional em tempo real para sistemas Meatz: Saipos, Cardápio Digital, iFood, Delivery Direto e Totens VideoSoft com rotinas de verificação automática e alertas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
